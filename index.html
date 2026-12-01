@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yenidən — tullantını pula çevir</title>
+<meta name="description" content="Kağız, plastik, metal və şüşəni tətbiqdə sifariş et, toplayıcı ünvanına gəlsin. Bakı üçün konsept prototipi.">
+<meta name="theme-color" content="#0F2547">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="az_AZ">
+<meta property="og:site_name" content="Yenidən">
+<meta property="og:title" content="Yenidən — tullantını pula çevir">
+<meta property="og:description" content="Kağız, plastik, metal və şüşəni tətbiqdə sifariş et, toplayıcı ünvanına gəlsin. Bakı üçün konsept prototipi.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Yenidən — tullantını pula çevir">
+<style>
+:root{--bg:#F5F8F6;--surface:#fff;--text:#10213A;--muted:#5B6B80;--navy:#0F2547;--green:#1F9D63;--line:#DCE5E0;--on-navy:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1830;--surface:#13274A;--text:#EAF1F8;--muted:#9FB0C6;--navy:#0F2547;--green:#38C487;--line:#25406B}}
+:root[data-theme="dark"]{--bg:#0B1830;--surface:#13274A;--text:#EAF1F8;--muted:#9FB0C6;--navy:#0F2547;--green:#38C487;--line:#25406B}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--navy);color:var(--on-navy)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:20px;letter-spacing:.3px}.logo span{color:#5BE0A3}
+nav{display:flex;gap:20px;align-items:center}nav a{color:#CFE0F5;text-decoration:none;font-size:15px}
+.btn{display:inline-block;background:var(--green);color:#fff;border:0;border-radius:12px;padding:12px 20px;font:600 16px system-ui;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;border:2px solid #5BE0A3;color:#fff}
+.hero{background:var(--navy);color:#fff;padding:64px 0 72px}
+.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:0 0 16px}
+.hero p{font-size:19px;color:#CFE0F5;max-width:560px;margin:0 0 28px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.tag{display:inline-block;font-size:13px;background:#1C3A6B;color:#BFE9D3;border-radius:20px;padding:4px 12px;margin-bottom:18px}
+section{padding:56px 0}
+h2{font-size:30px;margin:0 0 24px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card b{display:block;font-size:18px;margin-bottom:6px}.card p{margin:0;color:var(--muted);font-size:15px}
+.n{width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:12px}
+.em{font-size:30px;margin-bottom:8px}
+#giris{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.app{max-width:440px;margin:0 auto;background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:24px}
+label{display:block;font-size:14px;color:var(--muted);margin:14px 0 6px}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:16px system-ui}
+.app .btn{width:100%;margin-top:18px}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.ok{background:var(--surface);border:2px solid var(--green);border-radius:14px;padding:16px;margin-top:16px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin:10px 0 0}
+footer{background:var(--navy);color:#9FB7D6;padding:28px 0;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:640px){nav a:not(.btn){display:none}}
+.appwrap{position:fixed;inset:0;z-index:50;background:#071329;display:none}
+.appwrap.on{display:block}
+.phone{max-width:430px;margin:0 auto;height:100%;display:flex;flex-direction:column;background:var(--bg);padding-top:env(safe-area-inset-top,0px)}
+.atop{display:flex;align-items:center;justify-content:space-between;background:var(--navy);color:#fff;padding:14px 18px;font-weight:700}
+.atop button{background:none;border:0;color:#CFE0F5;font-size:15px;cursor:pointer}
+.body{flex:1;overflow:auto;padding:18px}
+.tabs{display:flex;border-top:1px solid var(--line);background:var(--surface);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs button{flex:1;background:none;border:0;padding:10px 0;color:var(--muted);font:600 11px system-ui;cursor:pointer}
+.tabs button.on{color:var(--green)}.tabs span{display:block;font-size:20px}
+.splash{height:100%;max-width:430px;margin:0 auto;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:32px;gap:12px}
+.splash .big{font-size:72px}.splash h1{margin:0;font-size:36px}.splash p{color:#BFD3EE;margin:0 0 24px}
+.splash .btn{width:100%;max-width:300px}.link{background:none;border:0;color:#5BE0A3;font:600 16px system-ui;cursor:pointer;padding:10px}
+.bal{background:var(--navy);color:#fff;border-radius:18px;padding:20px;margin-bottom:18px}.bal b{font-size:34px;display:block}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 4px;text-align:center;font:13px system-ui;color:var(--text);cursor:pointer}
+.tile span{display:block;font-size:28px}
+.chip{display:inline-block;font-size:12px;padding:3px 10px;border-radius:12px;background:var(--line);color:var(--text)}.chip.done{background:var(--green);color:#fff}
+.oc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.oc .btn{margin-top:10px;font-size:14px;padding:8px 12px}
+.pt{width:100%;border-collapse:collapse}.pt td{padding:12px 4px;border-bottom:1px solid var(--line)}
+.full{width:100%;margin-top:18px}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="logo">Yeni<span>dən</span></div>
+<nav><a href="#nece">Necə işləyir</a><a href="#material">Materiallar</a><a href="#mentege">Məntəqələr üçün</a><a class="btn" href="#giris">Tətbiqə giriş</a></nav></div></header>
+
+<div class="hero"><div class="w">
+<span class="tag">Konsept prototipi · Bakı</span>
+<h1>Tullantını pula çevir</h1>
+<p>Kağız, plastik, metal və şüşəni tətbiqdə sifariş et. Toplayıcı ünvanına gəlsin, çəkib təsdiq etsin, pulunu alasan.</p>
+<div class="row"><a class="btn" href="#giris">Tətbiqə giriş</a><a class="btn alt" href="#nece">Necə işləyir?</a></div>
+</div></div>
+
+<section id="nece"><div class="w"><h2>5 addımda</h2>
+<div class="grid">
+<div class="card"><div class="n">1</div><b>Növü seç</b><p>Kağız, plastik, metal, şüşə və ya elektronika.</p></div>
+<div class="card"><div class="n">2</div><b>Miqdarı yaz</b><p>Təxmini çəkini kq ilə göstər, istəsən foto əlavə et.</p></div>
+<div class="card"><div class="n">3</div><b>Vaxt seç</b><p>Sənə uyğun gün və saat aralığı.</p></div>
+<div class="card"><div class="n">4</div><b>Yerində çəkilsin</b><p>Toplayıcı gəlir, çəkini səninlə birlikdə təsdiqləyir.</p></div>
+<div class="card"><div class="n">5</div><b>Ödəniş</b><p>Nağd və ya kart ilə, çəki təsdiqlənəndən sonra.</p></div>
+</div></div></section>
+
+<section id="material" style="background:var(--surface)"><div class="w"><h2>Nə qəbul edirik?</h2>
+<div class="grid">
+<div class="card"><div class="em">📦</div><b>Kağız və karton</b><p>Qutular, qəzet, ofis kağızı.</p></div>
+<div class="card"><div class="em">🧴</div><b>Plastik</b><p>Butulkalar, qablar. Təmiz və ayrılmış olsun.</p></div>
+<div class="card"><div class="em">🥫</div><b>Metal</b><p>Alüminium qutular, mis, dəmir.</p></div>
+<div class="card"><div class="em">🍾</div><b>Şüşə</b><p>Butulka və bankalar.</p></div>
+<div class="card"><div class="em">🔌</div><b>Elektronika</b><p>Köhnə telefon, kabel, məişət cihazları.</p></div>
+</div></div></section>
+
+<section><div class="w"><h2>Niyə Yenidən?</h2>
+<div class="grid">
+<div class="card"><b>Şəffaf qiymət</b><p>Qiymətə sifarişdən əvvəl baxırsan, gizli tutulma yoxdur.</p></div>
+<div class="card"><b>Yoxlanılmış toplayıcılar</b><p>Hər toplayıcı tətbiqdə tanınır və izlənir.</p></div>
+<div class="card"><b>Birgə çəki</b><p>Miqdar səninlə birlikdə, yerində təsdiqlənir.</p></div>
+</div></div></section>
+
+<section id="mentege" style="background:var(--surface)"><div class="w"><h2>Qəbul məntəqələri üçün</h2>
+<p style="max-width:640px;color:var(--muted);margin:0 0 20px">Məntəqə və daşıma şirkətləri üçün sifarişlər bir paneldə toplanır: növ, həcm, ünvan və vaxt hazır gəlir. Avito və messencer müraciətlərini avtomatik emal edən süni intellekt botu da qoşula bilər.</p>
+<a class="btn" href="#giris">Tərəfdaş ol</a></div></section>
+
+<section id="giris"><div class="w" style="text-align:center"><h2>Tətbiqi sına</h2><p style="color:var(--muted);max-width:520px;margin:0 auto 20px">Telefon formatında tətbiq: sifariş ver, statusu izlə, balansını gör. Bu, demo versiyadır.</p><button class="btn" id="openApp">Tətbiqə giriş</button></div></section>
+
+<section><div class="w"><h2>Tez-tez verilən suallar</h2>
+<details><summary>Qiymət necə müəyyən olunur?</summary><p>Qiymət materialın növünə və bazar şəraitinə görə dəyişir. Real xidmətdə sifarişdən əvvəl tətbiqdə göstəriləcək.</p></details>
+<details><summary>Kiçik miqdarı da götürürsünüz?</summary><p>Minimum miqdar real xidmətdə müəyyən olunacaq. Prototipdə 1 kq-dan sifariş vermək olur.</p></details>
+<details><summary>Bu xidmət hazırdırmı?</summary><p>Xeyr, bu konsept prototipidir. Toplayıcılar, qiymətlər və ödəniş sistemi hələ qurulmayıb.</p></details>
+</div></section>
+
+<footer><div class="w">© Yenidən · Konsept prototipi · Ad müvəqqətidir</div></footer>
+
+<div class="appwrap" id="appw"><div id="appv" style="height:100%"></div></div>
+<script>
+var P={'Kağız və karton':[0.2,'📦'],'Plastik':[0.3,'🧴'],'Metal':[0.8,'🥫'],'Şüşə':[0.1,'🍾'],'Elektronika':[1,'🔌']};
+var S=null;try{S=JSON.parse(localStorage.getItem('yn')||'null')}catch(e){}S=S||{u:null,o:[]};
+function save(){try{localStorage.setItem('yn',JSON.stringify(S))}catch(e){}}
+var A=document.getElementById('appv'),W=document.getElementById('appw'),pre='Kağız və karton';
+var ST=['Qəbul olundu','Toplayıcı yolda','Tamamlandı'];
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function m(n){return n.toFixed(2)+' ₼'}
+function st(){var b=0,k=0;S.o.forEach(function(o){if(o.s==2){b+=o.sum;k+=o.kg}});return{b:b,k:k}}
+function go(r){location.hash='app-'+r}
+function openApp(){go(S.u?'home':'start')}
+function closeApp(){location.hash='giris'}
+function tabs(r){var t=[['home','🏠','Ana səhifə'],['new','➕','Sifariş'],['orders','📋','Sifarişlər'],['prices','💱','Qiymətlər'],['profile','👤','Profil']];
+return '<div class="tabs">'+t.map(function(x){return '<button class="'+(r==x[0]?'on':'')+'" onclick="go(\''+x[0]+'\')"><span>'+x[1]+'</span>'+x[2]+'</button>'}).join('')+'</div>'}
+function shell(r,title,body){return '<div class="phone"><div class="atop"><span>♻️ '+title+'</span><button onclick="closeApp()">Saytı aç</button></div><div class="body">'+body+'</div>'+tabs(r)+'</div>'}
+function pick(k){pre=k;go('new')}
+function login(){var v=document.getElementById('tel').value.trim();if(v.replace(/\D/g,'').length<9){document.getElementById('msg').textContent='Nömrəni düzgün yaz';return}S.u=v;save();go('home')}
+function calc(){var k=parseFloat(document.getElementById('kg').value)||0,p=P[document.getElementById('mat').value][0];document.getElementById('est').textContent=m(k*p)}
+function order(){var mat=document.getElementById('mat').value,kg=parseFloat(document.getElementById('kg').value)||0,adr=document.getElementById('adr').value.trim(),vax=document.getElementById('vax').value;
+if(kg<=0||!adr){document.getElementById('msg').textContent='Çəki və ünvanı yaz';return}
+S.o.unshift({mat:mat,kg:kg,adr:adr,vax:vax,s:0,sum:kg*P[mat][0]});save();go('orders')}
+function adv(i){if(S.o[i].s<2){S.o[i].s++;save();route()}}
+function out(){S.u=null;save();go('start')}
+function reset(){S={u:null,o:[]};save();go('start')}
+function view(r){
+if(!S.u&&r!='start'&&r!='login')r='start';
+if(r=='start')return '<div class="splash"><div class="big">♻️</div><h1>Yenidən</h1><p>Tullantını pula çevir</p><button class="btn" onclick="go(\'login\')">Başla</button><button class="link" onclick="go(\'login\')">Hesabım var</button></div>';
+if(r=='login')return '<div class="phone"><div class="atop"><span>Daxil ol</span><button onclick="go(\'start\')">Geri</button></div><div class="body"><label for="tel">Mobil nömrə</label><input id="tel" inputmode="tel" placeholder="+994 50 000 00 00"><button class="btn full" onclick="login()">Davam et</button><p class="note" id="msg">Prototip: nömrə yalnız bu cihazda saxlanır, SMS təsdiqi yoxdur.</p></div></div>';
+var x=st();
+if(r=='home')return shell(r,'Yenidən','<div class="bal">Balans (demo)<b>'+m(x.b)+'</b>Təhvil verilən: '+x.k+' kq</div><h3 style="margin:0 0 10px">Nə təhvil verirsən?</h3><div class="tiles">'+Object.keys(P).map(function(k){return '<button class="tile" onclick="pick(\''+k+'\')"><span>'+P[k][1]+'</span>'+k+'</button>'}).join('')+'</div><p class="note">Qiymətlər nümunədir, real qiymətlər tərəfdaş məntəqələrlə müəyyən olunacaq.</p>');
+if(r=='new')return shell(r,'Yeni sifariş','<label for="mat">Material</label><select id="mat" onchange="calc()">'+Object.keys(P).map(function(k){return '<option'+(k==pre?' selected':'')+'>'+k+'</option>'}).join('')+'</select><label for="kg">Təxmini çəki (kq)</label><input id="kg" type="number" min="1" value="10" oninput="calc()"><label for="adr">Ünvan</label><input id="adr" placeholder="Rayon, küçə, ev"><label for="vax">Vaxt</label><select id="vax"><option>Bu gün 18:00–21:00</option><option>Sabah 10:00–14:00</option><option>Sabah 18:00–21:00</option></select><div class="card" style="margin-top:16px">Təxmini məbləğ (nümunə qiymətlə)<b id="est" style="font-size:24px;margin:4px 0 0">'+m(10*P[pre][0])+'</b></div><button class="btn full" onclick="order()">Sifariş göndər</button><p class="note" id="msg"></p>');
+if(r=='orders')return shell(r,'Sifarişlər',S.o.length?S.o.map(function(o,i){return '<div class="oc"><b>'+o.mat+'</b> · '+o.kg+' kq · '+m(o.sum)+'<br><span class="note">'+esc(o.adr)+' · '+o.vax+'</span><br><span class="chip'+(o.s==2?' done':'')+'">'+ST[o.s]+'</span>'+(o.s<2?'<br><button class="btn" onclick="adv('+i+')">Növbəti mərhələ (demo)</button>':'')+'</div>'}).join(''):'<p class="note">Hələ sifariş yoxdur. Alt paneldən "Sifariş" seç.</p>');
+if(r=='prices')return shell(r,'Qiymətlər','<p class="note">Nümunə qiymətlər, 1 kq üçün.</p><table class="pt">'+Object.keys(P).map(function(k){return '<tr><td>'+P[k][1]+' '+k+'</td><td style="text-align:right"><b>'+m(P[k][0])+'</b></td></tr>'}).join('')+'</table>');
+if(r=='profile')return shell(r,'Profil','<div class="card"><b>'+esc(S.u)+'</b><p>Təhvil verilən: '+x.k+' kq · Balans: '+m(x.b)+' (demo)</p></div><button class="btn full" onclick="out()">Çıxış</button><button class="btn full" style="background:transparent;color:var(--muted);border:1px solid var(--line)" onclick="reset()">Demo məlumatı sıfırla</button>');
+return view('home')}
+function route(){var h=location.hash.slice(1);if(h.indexOf('app-')==0){W.classList.add('on');A.innerHTML=view(h.slice(4))}else{W.classList.remove('on')}}
+window.addEventListener('hashchange',route);
+document.querySelectorAll('a[href="#giris"],#openApp').forEach(function(e){e.addEventListener('click',function(ev){ev.preventDefault();openApp()})});
+route();
+</script>
+
+</body>
+</html>
